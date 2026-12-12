@@ -1,30 +1,26 @@
-# Site pessoal
+# Enzo Raitz | Site pessoal
 
-**Aluno:** Enzo Raitz
+Portfólio de Enzo Raitz, Analista de Qualidade de Software (QA): experiência, projetos, habilidades, formação e contato.
 
-**Disciplina:** Programação para Web 1 (UTFPR, Câmpus Dois Vizinhos)
+**Acesse:** https://raitz-enzo.github.io/SitePessoal/
 
-**Site publicado:** https://raitz-enzo.github.io/SitePessoal/
+## Destaques técnicos
 
-Projeto incremental: o mesmo site pessoal evolui a cada etapa, mantendo o histórico das versões no Git.
+- **HTML e CSS puros**, sem frameworks e sem JavaScript.
+- **Responsivo (Mobile First):** uma coluna no celular, grades em tablet e desktop, tipografia fluida com `clamp()`.
+- **Tema claro e escuro:** segue o sistema (`prefers-color-scheme`) e pode ser invertido pelo botão do menu, só com CSS (checkbox lido com `:has()`).
+- **Acessibilidade:** HTML semântico (`header`, `nav`, `main`, `section`, `article`, `time`), link "Pular para o conteúdo", foco visível, navegação por teclado, textos alternativos e respeito a `prefers-reduced-motion`.
+- **Compartilhamento e SEO:** `meta description`, `canonical`, favicon, Open Graph e Twitter Card com imagem 1200 x 630.
+- **Impressão:** estilos de `@media print` para gerar uma versão limpa em PDF pelo navegador.
 
-## Etapa 1: HTML puro
+## Estrutura
 
-**Objetivo:** criar a primeira versão do site pessoal usando somente HTML (sem CSS, frameworks ou JavaScript), com estrutura semântica, imagem, navegação interna, links para perfis e um formulário de contato demonstrativo.
+```
+index.html     conteúdo e estrutura
+estilos.css    apresentação, temas e responsividade
+imagens/       foto, favicon, imagem de compartilhamento e capturas de projetos
+```
 
-## Etapa 2: CSS externo
+## Como rodar localmente
 
-**Objetivo:** transformar visualmente a página da etapa 1, separando a estrutura e o conteúdo (`index.html`) da apresentação (`estilos.css`). Sem JavaScript e sem frameworks.
-
-**O que foi aplicado:**
-
-- arquivo CSS externo ligado por `<link rel="stylesheet">`;
-- cores, tipografia, espaçamentos, bordas e tamanhos, com variáveis CSS;
-- estilização de links, do menu fixo no topo e do formulário;
-- organização visual das seções no formato de landing page: apresentação com botões, formação em linha do tempo e habilidades em etiquetas;
-- estados `:hover`, `:focus` e `:disabled`;
-- tema claro e escuro: segue o tema do sistema (`prefers-color-scheme`) e o botão "Claro / Escuro" do menu inverte a escolha, só com CSS;
-- slideshow de destaques no meio da página, controlado pelo usuário (botões Anterior/Próximo e pontos), só com CSS;
-- `<head>` completo: favicon (`imagens/icone.svg`, com PNG de reserva), meta description, Open Graph e Twitter Cards com imagem de pré-visualização (`imagens/capa.png`);
-- links externos abrindo em nova aba (`target="_blank"`);
-- responsividade básica: `max-width` em `rem`, imagem com `max-width: 100%` e uma media query para telas pequenas.
+Abra o `index.html` no navegador. O site é publicado pelo GitHub Pages a partir da branch `main`.
